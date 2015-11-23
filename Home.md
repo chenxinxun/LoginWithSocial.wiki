@@ -1,4 +1,4 @@
-Welcome to the LoginWithSocial wiki!
+Welcome to the LoginWithSocial wiki!<br>
 x01.login with third part social account
  x01.1 login with facebook
   
@@ -12,9 +12,9 @@ x01.login with third part social account
  TWITTER_KEY,TWITTER_SECRET and io.fabric.ApiKey all of these can auto-generate 
 
 tips:
-1.open fabric plugin panel
-2.choose your app (the first time you may can not see the apps is normal pls don't worry) 
-3.view all kits and select Twitter kit
+<br>1.open fabric plugin panel
+<br>2.choose your app (the first time you may can not see the apps is normal pls don't worry) 
+<br>3.view all kits and select Twitter kit
 4.install Twitter kit then plugin auto-generate code for you,that's welfare for development
 
 some detail code read the offical development document 
